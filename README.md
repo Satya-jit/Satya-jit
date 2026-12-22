@@ -2,7 +2,7 @@
 
 # SATYAJIT DAS
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=FF2D55&center=true&vCenter=true&width=600&lines=Senior+DevOps+%2F+Platform+Engineer;InfraOps+%40+SonicWall;Building+resilient+infra%2C+one+commit+at+a+time;GitOps+native+%7C+Kubernetes+at+scale" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=FF2D55&center=true&vCenter=true&width=600&lines=Senior+DevOps+%2F+Platform+Engineer;PlatformInfra+%40+SonicWall;Building+resilient+infra%2C+one+commit+at+a+time;GitOps+native+%7C+Kubernetes+at+scale" alt="Typing animation" />
 
 <br/>
 
