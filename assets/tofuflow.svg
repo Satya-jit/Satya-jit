@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="96" viewBox="0 0 1060 96" role="img" aria-label="tofuflow">
+<rect width="1060" height="96" rx="12" fill="#10141b" stroke="#30363d"/>
+<text x="28" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="26" font-weight="bold" fill="#58d6ff">tofuflow</text>
+<text x="28" y="74" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#8b949e">Plan review for OpenTofu/Terraform — impact summary, risk gate, policy checks</text>
+<text x="1000" y="60" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="bold" fill="#58d6ff">→</text>
+</svg>
