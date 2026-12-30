@@ -28,4 +28,4 @@
 
 ### `$ exit`
 
-[rootbysatya.in](https://rootbysatya.in) · [LinkedIn](https://www.linkedin.com/in/satyajit-das-86bbb948/) · Bengaluru, India
+<a href="https://rootbysatya.in"><code>rootbysatya.in</code></a> · <a href="https://www.linkedin.com/in/satyajit-das-86bbb948/"><code>LinkedIn</code></a> · <code>Bengaluru, India</code>
