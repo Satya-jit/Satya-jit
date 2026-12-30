@@ -28,4 +28,8 @@
 
 ### `$ exit`
 
-<a href="https://rootbysatya.in"><code>rootbysatya.in</code></a> · <a href="https://www.linkedin.com/in/satyajit-das-86bbb948/"><code>LinkedIn</code></a> · <code>Bengaluru, India</code>
+<p>
+  <a href="https://rootbysatya.in"><img src="./assets/btn-website.svg" alt="rootbysatya.in" height="52" /></a>
+  <a href="https://www.linkedin.com/in/satyajit-das-86bbb948/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="52" /></a>
+  <img src="./assets/btn-location.svg" alt="Bengaluru, India" height="52" />
+</p>
