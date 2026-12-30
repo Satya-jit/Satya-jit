@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Satyajit Das — Senior Platform Engineer" width="100%" />
+  <img src="./assets/hero.svg?v=2" alt="Satyajit Das — Senior Platform Engineer" width="100%" />
 </p>
 
 ### `$ pacman -Q tools`
@@ -13,7 +13,7 @@
 ### `$ cat stack.txt`
 
 <p align="center">
-  <img src="./assets/stack.svg" alt="Kubernetes, FluxCD, Terraform, OpenTofu, Go, Helm, ESO, cert-manager, GitLab CI, Datadog, GCP, AWS, Azure, OCI, Prometheus, Grafana, Python" width="100%" />
+  <img src="./assets/stack.svg?v=2" alt="Kubernetes, FluxCD, Terraform, OpenTofu, Go, Helm, ESO, cert-manager, GitLab CI, Datadog, GCP, AWS, Azure, OCI, Prometheus, Grafana, Python" width="100%" />
 </p>
 
 ### `$ contributions --snake`
